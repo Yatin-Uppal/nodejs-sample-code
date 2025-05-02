@@ -4,9 +4,9 @@
   "description": "NodeJS Backend",
   "main": "./src/app.ts",
   "scripts": {
-    "start": "node -r module-alias/register ./dist/app.js",
-    "build": "tsc -p ./tsconfig.prod.json",
-    "dev": "npm run swagger && npm run routes && nodemon --watch 'src/**/*.ts' --exec ts-node -r tsconfig-paths/register src/app.ts",
+    "start": "node init && node -r module-alias/register ./dist/app.js",
+    "build": "node init && tsc -p ./tsconfig.prod.json",
+    "dev": "node init && npm run swagger && npm run routes && nodemon --watch 'src/**/*.ts' --exec ts-node -r tsconfig-paths/register src/app.ts",
     "swagger": "tsoa spec",
     "routes": "tsoa routes"
   },
@@ -27,6 +27,7 @@
     "joi": "^17.13.3",
     "module-alias": "^2.2.2",
     "morgan": "^1.10.0",
+    "node-fetch": "^3.3.2",
     "swagger-express-ts": "^1.1.0",
     "swagger-ui-express": "^4.6.3",
     "tsoa": "latest"

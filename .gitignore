@@ -2,8 +2,6 @@
 node_modules/
 
 # Environment variables
-.env
-.env.local
 .env.*.local
 
 # Build output
@@ -19,7 +17,6 @@ yarn-error.log*
 
 # IDE/Editor specific
 .idea/
-.vscode/
 *.swp
 *.swo
 .DS_Store
@@ -45,3 +42,4 @@ temp/
 public/swagger.json
 
 
+config.bat
